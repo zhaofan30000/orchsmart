@@ -1,0 +1,10 @@
+[Unit]
+Description=Hourly OrchSmart MPPI timer for Row 3
+Wants=row7-mppi.timer
+
+[Timer]
+OnCalendar=*-*-* *:00:00 UTC
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target

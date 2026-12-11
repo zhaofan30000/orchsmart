@@ -1,0 +1,10 @@
+[Unit]
+Description=Collect AquaSpy soil moisture readings
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/code/OrchSmart/code/file_sync
+EnvironmentFile=%h/.config/orchsmart/collector.env
+ExecStart=%h/code/OrchSmart/.venv/bin/python %h/code/OrchSmart/code/file_sync/fetch_aquaspy_data.py

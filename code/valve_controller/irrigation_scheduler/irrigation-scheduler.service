@@ -1,0 +1,6 @@
+[Unit]
+Description=Irrigation Scheduler
+
+[Service]
+Type=oneshot
+ExecStart=%h/scripts/irrigation_scheduler.sh

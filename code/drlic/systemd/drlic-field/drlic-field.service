@@ -1,0 +1,12 @@
+[Unit]
+Description=DRLIC field irrigation decision for Row 1
+After=network-online.target
+StartLimitIntervalSec=1h
+StartLimitBurst=5
+
+[Service]
+Type=oneshot
+Restart=on-failure
+RestartSec=10min
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/bin/bash %h/code/OrchSmart/code/drlic/systemd/drlic-field/drlic_field.sh 1

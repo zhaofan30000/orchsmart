@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+.next/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+credentials.sh
+valves.prod.env
+*.local.h
+orchsmart_local.h
+*.npz
+*.zip
+.DS_Store

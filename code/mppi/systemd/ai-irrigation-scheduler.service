@@ -1,0 +1,13 @@
+[Unit]
+Description=Hourly OrchSmart MPPI control for Row 3
+After=network-online.target
+StartLimitIntervalSec=5min
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash %h/code/OrchSmart/code/mppi/systemd/ai_irrigation_scheduler.sh 3
+Restart=on-failure
+RestartSec=30s
+RestartPreventExitStatus=74
+Environment=PYTHONUNBUFFERED=1

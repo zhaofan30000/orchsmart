@@ -1,0 +1,10 @@
+[Unit]
+Description=Collect AquaSpy readings every 15 minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/15:00
+Persistent=true
+Unit=orchsmart-aquaspy.service
+
+[Install]
+WantedBy=timers.target

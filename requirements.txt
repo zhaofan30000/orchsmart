@@ -1,0 +1,6 @@
+numpy
+scipy
+requests
+urllib3
+CouchDB
+tzdata; platform_system == "Windows"

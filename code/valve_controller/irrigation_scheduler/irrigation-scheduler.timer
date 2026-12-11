@@ -1,0 +1,11 @@
+[Unit]
+Description=Timer for irrigation-scheduler
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=15min
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

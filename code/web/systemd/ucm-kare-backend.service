@@ -1,0 +1,12 @@
+[Unit]
+Description=OrchSmart dashboard field API
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=%h/.config/orchsmart/web.env
+ExecStart=/bin/bash %h/code/OrchSmart/code/web/systemd/ucm_kare_backend.sh
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
